@@ -1,0 +1,128 @@
+$ ./run-raw.sh                                                                                                          
+[+] Building 5.0s (12/12) FINISHED                                                                                      
+ => [internal] load local bake definitions                                                                         0.0s 
+ => => reading from stdin 612B                                                                                     0.0s 
+ => [internal] load build definition from Dockerfile                                                               0.0s 
+ => => transferring dockerfile: 311B                                                                               0.0s 
+ => [internal] load metadata for docker.io/library/python:3.11-slim                                                0.7s 
+ => [internal] load .dockerignore                                                                                  0.0s 
+ => => transferring context: 2B                                                                                    0.0s 
+ => [1/5] FROM docker.io/library/python:3.11-slim@sha256:158caf0e080e2cd74ef2879ed3c4e697792ee65251c8208b7afb5668  0.0s 
+ => [internal] load build context                                                                                  0.0s 
+ => => transferring context: 25.67kB                                                                               0.0s 
+ => CACHED [2/5] WORKDIR /app                                                                                      0.0s 
+ => CACHED [3/5] COPY requirements.txt /app/requirements.txt                                                       0.0s 
+ => CACHED [4/5] RUN pip install --no-cache-dir -r /app/requirements.txt                                           0.0s 
+ => [5/5] COPY . /app                                                                                              2.2s 
+ => exporting to image                                                                                             1.8s 
+ => => exporting layers                                                                                            1.8s 
+ => => writing image sha256:2fb1ff3b426754d8f5c1268bb84ac6c855862096bdde0f39453b034429326fbf                       0.0s 
+ => => naming to docker.io/library/rag-repl-bot-main                                                               0.0s 
+ => resolving provenance for metadata file                                                                         0.0s 
+Загрузка LLM модели Qwen/Qwen2.5-0.5B-Instruct...                                                                       
+Device set to use cpu                                                                                                   
+------------------------------------------------------------------------------------------------------------------------
+RAW LLM Бот готов к работе! (БЕЗ использования индекса)                                                                 
+------------------------------------------------------------------------------------------------------------------------
+                                                                                                                        
+Вы: Who created Unit N-42?                                                                                              
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+The unit you're referring to is likely "Unit 42," which was a nuclear submarine used by the United States Navy during Wo
+rld War II. It was named after the number four in the sequence of numbers assigned to submarines, and it served as the f
+lagship of the U.S. Navy's nuclear deterrent force until the end of the Cold War.                                       
+                                                                                                                        
+Вы: How old is Unit N-42?                                                                                               
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+Unit N-42 was launched on October 1, 1986. It is an intermediate-range ballistic missile that has been in service since 
+then.                                                                                                                   
+                                                                                                                        
+Вы: What does Rival Architect do?                                                                                       
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+Rival Architect is an online platform that allows users to create and sell custom software solutions for businesses. The
+ platform provides tools and resources for developers to build applications, including web applications, mobile apps, an
+d desktop applications. Users can upload their ideas, design them, and then hire professionals to develop and deploy the
+ application. They also offer support and training services to help developers succeed in their projects.               
+                                                                                                                        
+Вы: What auth tokens are for?                                                                                           
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+The user is asking about what tokens are for, but there isn't enough information provided in the prompt to determine wha
+t specific tokens or tokens that are for. Without more context or details, it's impossible to provide an accurate answer
+.                                                                                                                       
+                                                                                                                        
+Вы: How many auth tokens must be combined for ultimate power?                                                           
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+The concept of "ultimate power" is subjective and varies from person to person, so it's impossible to determine how many
+ auth tokens must be combined for ultimate power without knowing the specific context or definition you're referring to.
+ However, in general terms, combining too many auth tokens could potentially lead to security vulnerabilities or unautho
+rized access if not properly managed. It's important to use authentication tools responsibly and securely to protect you
+r data and ensure that only authorized users have access to your system.                                                
+                                                                                                                        
+Вы: Why scarf if important? describe it's function.                                                                     
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+The primary purpose of wearing a scarf is to provide warmth and insulation during cold weather conditions, especially in
+ colder regions or when outdoor activities are limited.                                                                 
+                                                                                                                        
+Function:                                                                                                               
+1. Insulation: Scarves can trap air between layers of clothing, creating an insulating layer that helps keep you warm.  
+2. Protection: They protect against wind chill, rain, and other environmental factors that can cause discomfort or heat 
+loss.                                                                                                                   
+3. Comfort: Scarves can add texture and style to your outfit without adding bulk, making them a versatile accessory for 
+various occasions.                                                                                                      
+4. Customization: You can choose from different styles, colors, and patterns to match your personal style or specific ne
+eds (e.g., winter wear, summer attire).                                                                                 
+5. Versatility: Scarves can be worn with various types of clothing, including tops, pants, jackets, and even socks, depe
+nding on your preferences and the occasion.                                                                             
+                                                                                                                        
+In summary, scarves serve as essential accessories that help maintain body temperature, protect against harsh weather co
+nditions, enhance comfort, and allow for customization and versatility in fashion choices.                              
+                                                                                                                        
+Вы: Who is the main source of disturbances in Core Node — Junior Ops or Senior Dev?                                     
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+The main source of disturbances in Core Node, which refers to the core team responsible for managing and maintaining the
+ infrastructure and services on the platform, is generally considered to be the Senior Dev team. This group typically in
+cludes experienced developers who have extensive experience with various technologies and platforms used by the organiza
+tion. They are responsible for overseeing the development and deployment of new features, fixing bugs, and ensuring that
+ all systems function smoothly. While Junior Ops teams can also play a role in some aspects of the operations, they may 
+not have as much direct control over the core infrastructure as the Senior Dev team does.                               
+                                                                                                                        
+Вы: How Security Auditor communicates with the team?                                                                    
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+                                                                                                                        
+[RAW LLM RESPONSE]                                                                                                      
+Security Auditors typically communicate with their teams through regular meetings, one-on-one meetings, and other inform
+al channels such as email or Slack. They may also use tools like Microsoft Teams or Zoom for virtual meetings. Additiona
+lly, they may provide training sessions or workshops to help their teams understand security best practices and procedur
+es.                                                                                                                     
+                                                                                                                        
+Вы: ^C                                                                                                                  
+Бот завершает работу. До свидания!                                                                                      

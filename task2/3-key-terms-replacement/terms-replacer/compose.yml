@@ -1,0 +1,10 @@
+services:
+  main:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: terms_replacer
+    volumes:
+      - ./knowledge-base:/app/knowledge-base
+      - ./../../2-data-acquisition/mediawiki-downloader/data:/app/data
+

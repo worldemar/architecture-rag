@@ -1,0 +1,13 @@
+services:
+  main:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: main
+    depends_on:
+      - qdrant
+  qdrant:
+    image: qdrant/qdrant:v1.16.2-unprivileged
+    ports:
+      - 6333:6333
+    container_name: qdrant

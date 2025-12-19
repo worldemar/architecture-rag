@@ -1,0 +1,10 @@
+services:
+  main:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: main
+    volumes:
+      - ../../task3/index-builder/index:/app/index
+      - ./hf_cache:/root/.cache/huggingface
+
