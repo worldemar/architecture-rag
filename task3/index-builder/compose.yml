@@ -1,0 +1,10 @@
+services:
+  main:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: main
+    volumes:
+      - ../../task2/3-key-terms-replacement/terms-replacer/knowledge-base:/app/knowledge-base
+      - ./index:/app/index
+

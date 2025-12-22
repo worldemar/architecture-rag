@@ -1,0 +1,1 @@
+docker compose run --rm --entrypoint bash --user 0:0 rasa-gpu
