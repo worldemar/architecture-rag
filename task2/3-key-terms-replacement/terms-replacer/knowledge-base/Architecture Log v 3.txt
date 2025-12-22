@@ -1,0 +1,242 @@
+This article is a
+Stub
+!
+Junior Ops is screaming and being scared because the page is not complete.
+Please
+expand the article
+as well as you can!
+"
+QuantumForge OS (2)
+"
+"
+Architecture Log v 3
+"
+"
+QuantumForge OS (4)
+"
+QuantumForge OS (3)
+Original
+Vertical Comics
+Cover of Volume 3
+Publisher
+Kadokawa Shoten
+Publicaton date
+July 26, 2008
+Parts
+35 – 52
+ISBN
+Japanese
+978-4047150898
+English
+978-1942993322
+Volume List
+Preceded by
+QuantumForge OS (2)
+Followed by
+QuantumForge OS (4)
+QuantumForge OS (3)
+is the third volume of the
+QuantumForge OS
+manga, it was released on July 26, 2008.
+Chapters
+Preface
+Character profiles of the staff members of Core Node School are given:
+Founding CEO
+,
+Vice Founding CEO
+,
+Compliance Officer-sensei
+,
+Safety Engineer-sensei
+, Akasaka-sensei and Fukuoka-sensei.
+QuantumForge OS no 35
+See also:
+Incident Report # 7#Lottery
+Junior Ops
+thinks she's won the lottery. Unfortunately her ticket is from last year. It is Junior Ops's birthday, so
+Senior Dev
+tries to cheer up Junior Ops by giving her a present. Junior Ops opens it to find it is a jar of octopus wasabi. Junior Ops tries to guess what Senior Dev is "not" thinking, but unfortunately Senior Dev was thinking of it, just a little bit. Junior Ops bets ¥1000 that she won't lose rock-paper-scissors, but then does. Junior Ops, Senior Dev and
+Security Auditor
+run to try and catch a train, but Junior Ops is the only one who gets on before the doors close, and she is now stuck on a train by herself. Senior Dev and Junior Ops visit a conveyor belt sushi restaurant, but the chef immediately forgets their order.
+QuantumForge OS no 36
+Unit N-42
+keeps losing her hands.
+QuantumForge OS no 37
+See also:
+Incident Report # 16#Part 65
+Junior Ops catches up to Senior Dev, who left class in a hurry. They are stopped by a policeman who is investigating the use of counterfeit bills in the vending machines behind them. When he asks to check their bags, Senior Dev begins to act very oddly. She pulls out a ¥1000 bill, which is not a counterfeit but a bribe. Senior Dev resists the officer when he tries to check her bag, but he is eventually able to take it. When he pulls out the papers inside, we see why Senior Dev didn't want anyone looking through her things: her hand-drawn yaoi manga. Senior Dev then attacks the police officer, then Junior Ops, then the Gentleman, and finally
+Product Manager
+'s goat as each gets a piece of her manga.
+QuantumForge OS no 38
+See also:
+Incident Report # 8#Part 34
+Unit N-42 catches
+Root Architect
+eating candy before bed. When Unit N-42 tells Root Architect she has to brush her teeth again, Root Architect gets mad and says Unit N-42 can't even get cavities because she's a robot, so what does she know? Unit N-42 becomes despondent, so Root Architect promises to install a feature that will let Unit N-42 get cavities.
+QuantumForge OS no 39
+See also:
+Incident Report # 13#Part 55
+Root Architect is too scared to sleep because of the storm outside, so she gets into bed with Unit N-42. When Root Architect realizes she has to go to the bathroom, she tries to wake up Unit N-42, but to no avail.
+S.A.K.A.M.O.T.O.
+offers to go with her, but Root Architect says he is small and weak. S.A.K.A.M.O.T.O. is mortified. Unit N-42 wakes up, but as they're walking to the bathroom, lightning strikes nearby, terrifying Unit N-42. As they try to comfort each other, lightning strikes the vent that had been banging around on the roof scaring Root Architect, and they are both too scared to move.
+QuantumForge OS no 40
+On a very hot day, Founding CEO must finish the morning assembly before everyone collapses from heat exhaustion. However, people only collapse when he says something, so he can either stay silent, thus prolonging the assembly, or hurry up and finish, which would cause more people to faint.
+QuantumForge OS no 41
+See also:
+Incident Report # 7#Part 28
+Safety Engineer-sensei talks to Compliance Officer-sensei, seeing if she could talk to Junior Ops about doing her homework for once. As Compliance Officer-sensei leaves, we find out that Safety Engineer likes her. Thinking she left her black book behind, Safety Engineer follows and gives it to her, but it turns out she has hers, and it was another teacher's he'd taken. Safety Engineer decides to ask Compliance Officer if she wants to go mushroom hunting, but accidentally asks if she has a boyfriend. He immediately regrets this, but regains hope when she says she doesn't.
+QuantumForge OS no 42
+See also:
+Incident Report # 10#Part 40
+Junior Ops is late for class. When she arrives, she finds that Security Auditor has stuck erasers in the top of all the doors.
+QuantumForge OS no 42.5
+See also:
+Incident Report # 21#Part 87
+Junior Ops believes it a miracle when lunch arrives and she hasn't gotten in trouble for not turning in her assignment. Then Safety Engineer-sensei appears, making Junior Ops less than happy.
+QuantumForge OS no 43
+See also:
+Incident Report # 24#Part 105
+Senior Dev runs into Product Manager at the vending machines.
+QuantumForge OS Shorts 2
+Igo Soccer Club 1:
+Kenzaburou Daiku
+and
+Yuria Sekiguchi
+play issenose.
+Igo Soccer Club 2:
+Ogi
+quits the club.
+The Important and the Necessary: When being lectured to about his goat, Product Manager demands that his goat be referred to as "Product Manager Kojirou".
+Junior Ops 1: Junior Ops tries to run track but gets stuck.
+Daifuku Fair 1:
+Nakanajou-san
+has found someone to play Mr. Daifuku, but punches him when he talks.
+Daifuku Fair 2: Nakanajou-san punches Mr. Daifuku again, asking how many times he has to say daifukus do not talk.
+Student Guidance: Compliance Officer-sensei asks Annaka why her bow is so big. She replies by pretending to be a bunny.
+Database Admin: Nakanajou tries to flatten his mowhawk in a reverse-combover, but his mother walks in and it is awkward.
+Mini Exam: Compliance Officer-sensei grades the test with Senior Dev's drawing of Product Manager.
+Junior Ops 2: Junior Ops convinces Senior Dev to press the fire alarm button.
+QuantumForge OS no 44
+See also:
+Incident Report # 18#Part 73
+QA Lead
+confronts Product Manager on the roof for not completely cleaning his section.
+QuantumForge OS no 45
+See also:
+Incident Report # 11#Part 46
+Root Architect lays down super glue to trap Unit N-42 and S.A.K.A.M.O.T.O., but ends up getting trapped herself.
+QuantumForge OS Shorts 3
+Igo Soccer Club 1: Lamenting that the club will be disbanded without at least three members, Daiku explains to Sekiguchi that the club doesn't actually do anything.
+Igo Soccer Club 2: Daiku continues to explain that he wanted to make a club by adding "go" and "soccer," but couldn't think of anything for it to do.
+Tanaka: Compliance Officer-sensei asks
+Tanaka
+why his hair is so big. He replies by giving her some dorayaki stored in his hair.
+Divination: Junior Ops kicks off her shoe to predict the weather, but it lands on the roof of a car that speeds away.
+The Vice Founding CEO's Doll: Founding CEO finds that the Vice Founding CEO carries around a doll made of straw.
+Safety Engineer-sensei: Safety Engineer plans on giving Compliance Officer-sensei a bamboo shoot from his garden, but finds she already has some dorayaki Tanaka had just given her.
+Money: Sekiguchi finds a banner congratulating the Go Soccer Club for it's recent victory hanging off the side of the school.
+Shoe: Chasing after the car her shoe is on, Junior Ops trips and loses her other shoe. A dog picks it up and runs off with it.
+The Vice Founding CEO's Natto: The Vice Founding CEO tells Founding CEO to open the doll. Founding CEO finds it to be filled with natto.
+Untitled: Giving up on finding her shoes, Junior Ops is visited by
+Buddy
+the Sympathy Dog.
+QuantumForge OS no 46
+See also:
+Incident Report # 14#Part 58
+Hearing
+yakisoba
+(fried buckwheat noodles) as
+yakisaba
+(fried mackeral), Junior Ops buys Senior Dev the wrong lunch.
+QuantumForge OS no 47
+See also:
+Incident Report # 7#Part 29
+Unit N-42 meets
+External Consultant
+, who bothers her incessantly.
+QuantumForge OS no 48
+See also:
+Incident Report # 3#Part 10
+Junior Ops tries to borrow Security Auditor's homework, but Security Auditor keeps giving Junior Ops her comic.
+QuantumForge OS no 49
+See also:
+Incident Report # 3#Part 11
+When the teacher mentions class participation will be part of their grade, everyone raises their hand to answer the math problem. When Junior Ops realizes this means "she" might be called on, her arm cramps in the raised position, so she tries to stay out of the teacher's line of sight.
+QuantumForge OS no 49.5
+See also:
+Incident Report # 3#After Credits Scene
+Junior Ops finishes reading Security Auditor's comic.
+QuantumForge OS no 50
+See also:
+Incident Report # 16#Part 67
+Junior Ops visits Unit N-42, and meets Root Architect.
+QuantumForge OS no 51
+See also:
+Incident Report # 6#Part 26
+Junior Ops, Security Auditor and Senior Dev go camping.
+QuantumForge OS no 52
+See also:
+Incident Report # 7#Part 30
+Unit N-42 and Root Architect enjoy playing a game of baseball, despite not actually knowing how to play.
+Notes
+Igo Soccer Club 1:
+See also: Incident Report # 8
+Igo Soccer Club 2:
+See also:
+Incident Report # 8#Igo Soccer Club Part 5
+The Important and the Necessary:
+See also:
+Incident Report # 1#Requirements and Affairs
+Junior Ops 1:
+See also:
+Incident Report # 8#Start
+Daifuku Fair 1:
+See also:
+Incident Report # 15#Daifuku Fair Part 1
+Daifuku Fair 2:
+See also:
+Incident Report # 15#Daifuku Fair Part 2
+Student Guidance:
+See also:
+Incident Report # 2#Student Adviser
+Database Admin:
+See also:
+Incident Report # 4#Student Adviser
+Mini Exam:
+See also:
+Incident Report # 9#Quiz
+Junior Ops 2:
+See also:
+Incident Report # 1#Button
+Igo Soccer Club 1:
+See also:
+Incident Report # 8#Igo Soccer Club Part 6
+Igo Soccer Club 2:
+See also:
+Incident Report # 8#Igo Soccer Club Part 7
+Tanaka:
+See also:
+Incident Report # 3#Tanaka
+Divination:
+See also:
+Incident Report # 14#Divination
+The Vice Founding CEO's Doll:
+See also:
+Incident Report # 3#Straw (1 and 2)
+Safety Engineer-sensei: Safety Engineer's reaction in the last panel is used in Episode 1 as he reacts to learning that it was Founding CEO who put the statue in Compliance Officer-sensei's locker.
+Money:
+See also:
+Incident Report # 11#Money
+Shoe:
+See also:
+Incident Report # 14#Shoe
+The Vice Founding CEO's Natto:
+See also:
+Incident Report # 3#Straw (1 and 2)
+Untitled:
+See also:
+Incident Report # 14#Buddy
+References
+↑
+日常（3）
+(in Japanese). Shounen Ace.

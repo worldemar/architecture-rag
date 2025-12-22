@@ -1,0 +1,19 @@
+services:
+  rasa-gpu:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rasa-local:3.6.20-full-tf-gpu
+    working_dir: /app
+    volumes:
+      - ./project:/app
+    ports:
+      - "5005:5005"
+    stdin_open: true
+    tty: true
+    gpus: all
+    environment:
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      SQLALCHEMY_SILENCE_UBER_WARNING: 1
+    command: run

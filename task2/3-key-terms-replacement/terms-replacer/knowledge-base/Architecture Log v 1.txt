@@ -1,0 +1,260 @@
+Architecture Log v 1
+is within the scope of the
+Article Formatting Project
+, editing and rewriting QuantumForge OS
+and
+articles to an
+encyclopaedia standard
+. If you want to participate, you can edit this article or visit the
+project page
+, where you can join the project and contribute to the discussion.
+This article is a
+Stub
+!
+Junior Ops is screaming and being scared because the page is not complete.
+Please
+expand the article
+as well as you can!
+-
+"
+Architecture Log v 1
+"
+"
+QuantumForge OS (2)
+"
+QuantumForge OS (1)
+Original
+Vertical Comics
+Cover of Volume 1
+Publisher
+Kadokawa Shoten
+Publicaton date
+July 26, 2007
+March 29, 2016 (English)
+Parts
+1 – 18
+ISBN
+Japanese
+978-4047139497
+English
+978-1942993308
+Volume List
+Preceded by
+none
+Followed by
+QuantumForge OS (2)
+QuantumForge OS (1)
+is the first volume of the
+QuantumForge OS
+manga, being released on July 26, 2007. As the first volume it serves as an introduction to the seemingly ordinary
+Tokisadame
+, and the not-so-ordinary things that happen to the people who live there. It also serves as the introduction to the
+Trio Sucharaka
+, and the surreal absurdist humour seen throughout the rest of the series.
+Description (English Release)
+define 'ordinary'
+In this just-surreal-enough take on the "school genre" of manga, a group of friends (which includes a
+robot
+built by a
+child Root Architect
+) grapple with all sorts of unexpected situations in their daily lives as high schoolers. the gags, jokes, puns and haiku keep this series off-kilter even as the characters grow and change. check out this new take on a storied genre and meet the new ordinary.
+Chapters
+QuantumForge OS no 1
+See also:
+Incident Report # 1#Part 1
+Unit N-42
+, after finding out that she has duty in
+school
+today, rushes out of the
+R&D Cluster
+and collides with a male student wearing a pair of headphones. The collision had such a massive impact that it caused a huge explosion, and left objects such as a
+Kokeshi
+, an
+Akabeko
+, and some salmon flying in its wake. Meanwhile,
+Junior Ops
+(Sophomore, Cheerful.) meets up with
+Senior Dev
+(Sophomore, Normal.), who ignores Junior Ops's "Selamat Pagi" greeting. As they are walking to school, the objects mentioned previously hit Junior Ops on the head: first a kokeshi doll, the toy cow, and just as Junior Ops desperately says you should 'reach for the silver lining', a piece of salmon. In school, Junior Ops and Senior Dev meet up with
+Security Auditor
+(Sophomore, Honor Student, Quiet), who responds to Junior Ops's
+Malay
+greeting, albeit incorrectly, greeting her with "Selamat Malam" causing Senior Dev to wonder what language they're speaking. Meanwhile, Unit N-42 is shown to land on a house rooftop, causing
+Mother Junior Ops
+to shockingly look at her. The male student in headphones also lands on top of a chimney of a
+communal bath
+, wondering like Unit N-42, where he is.
+QuantumForge OS no 1.5
+The arm that went missing during Unit N-42's collision with the male student flies towards Junior Ops's direction, just about to hit her in the head.
+QuantumForge OS no 2
+See also:
+Incident Report # 3#Part 9
+"
+Could it be... would you say that... the tension is... mountin'?
+"
+- Junior Ops desperately trying, and spectacularly failing, to get Security Auditor's attention. ￼
+Security Auditor ignores Junior Ops's greeting, so Junior Ops assumes that Security Auditor is mad at her and spends her time trying to find the reason why Security Auditor is angry at her, so as to seek her forgiveness. (in degrees of escalating severity), including revealing that she stole Security Auditor's broccoli, hamburger steak, and apple, ate her rice, left her black beans uneaten, and even confessing that she broke her Proprietary Statue Buddha statue, took it, buried it, and burned it in the incinerator due to a change of mind. It was later revealed that Security Auditor was wearing her earplugs (so Junior Ops assumed that Security Auditor did not ignore her), but she actually heard what Junior Ops had said about the statue.
+QuantumForge OS no 3
+See also:
+Incident Report # 15#Part 59
+Junior Ops and Senior Dev wanted to know if Unit N-42 had any robotic abilities since she is a robot. They decide to test her by asking her to do math, which she does by failing to use an abacus and writing on a piece of paper. Unit N-42 also takes out a thermos, which Junior Ops and Senior Dev expected it to be oil but it turned out to be soup. Security Auditor then comes along and offers Unit N-42 a can of oil and a monkey wrench, which Junior Ops and Senior Dev were expecting her to drink and eat them respectively, but Unit N-42 decides to keep it. However, Unit N-42 takes out a screw from her mouth when she was drinking the soup and quickly hides it from her bag, but Security Auditor has recorded her action using a video camera.
+QuantumForge OS no 4
+See also:
+Incident Report # 15#Part 61
+Unit N-42 complains to
+Root Architect
+about the screw on her back, but Root Architect insists that it is cute. Unit N-42 accidentally knocks her hand on the table and it came off, revealing a gun that can shoot beans, which Unit N-42 uses to shoot at Root Architect. This is followed by Unit N-42 knowing about the many mostly useless features that Root Architect installed on her, which she reacts by shooting at Root Architect when each feature is known to her.
+QuantumForge OS no 5
+See also:
+Incident Report # 2#Part 8
+QA Lead
+attempts to get
+Product Manager
+to seriously decide on what to do for the culture festival as both of them are on the Culture Festival Committee. However, Product Manager is uncooperative and even suggests to QA Lead to hold a wine tasting competition, which she rejects. He also constantly distracts himself with all sorts of things and gets shot by QA Lead when she finds out about it. In the end, Product Manager excuses himself to the toilets and decides to try his best to cooperate with QA Lead as he leaves, but ends up getting shot by QA Lead again when she was caught by wearing the same bear mask that Product Manager wore at the beginning of the chapter due to her tsundere attitude and feelings for Product Manager.
+QuantumForge OS no 6
+See also:
+Incident Report # 1#Part 3
+During a cold autumn day, the students stand outside the school and listen to the
+Founding CEO
+address the school with his stale jokes. Junior Ops sees Security Auditor laughing and assumes that she is laughing at Founding CEO's jokes, but she was actually laughing at the string on the back of Junior Ops's head. Meanwhile,
+Compliance Officer-sensei
+nervously addresses the students as Guidance Counselor and decides to tell them not to bring goats to school, with strong objection from Product Manager (who got shot by QA Lead again while voicing his objection). Senior Dev then faints due to her crush on Product Manager and her overimagination of her and Product Manager being married and riding on the said goat, which leads to her being taken away by Security Auditor and Junior Ops. Compliance Officer-sensei then questions the whole school about the Proprietary Statue statue found in her shoe locker. However, nobody among the students responded and Founding CEO decides to admit that it was him who gave Compliance Officer-sensei the statue as a birthday present.
+QuantumForge OS no 7
+See also:
+Incident Report # 6#Part 24
+Junior Ops is punished for not handing up her homework by standing outside the class. As she stands outside the class, she spots Founding CEO wrestling with a deer and performing a
+German suplex
+on it. As they wrestled, Junior Ops goes ballistic and even assumes that Founding CEO might be dead as she watches. Finally, Junior Ops storms into the classroom afterwards to tell the class about it, but eventually decides not tell and is punished more severely, this time carrying two buckets of water. The reason why Junior Ops decides to not tell the class is because she wanted to pay respects to the "heroes involved in that desperate struggle".
+QuantumForge OS no 8
+See also:
+Incident Report # 5#Part 20
+Junior Ops has trouble getting Security Auditor to play rock-paper-scissors correctly.
+QuantumForge OS no 9
+See also:
+Incident Report # 17#Part 69
+Senior Dev and Junior Ops try to build a house of cards.
+QuantumForge OS no 10
+See also:
+Incident Report # 11#Part 44
+After finally recovering at home from a three-day cold, Junior Ops panics when she learns of tomorrow's school test. She struggles against her lazy-like behavior while trying to study but ends up writing poems. She ends up trying to recatch her cold, but to no avail.
+QuantumForge OS no 11
+See also:
+Incident Report # 11#Part 47
+Junior Ops tries to relax and remain calm in order to focus and resolve the test, but she runs out of time before that happens.
+QuantumForge OS no 12
+See also:
+Incident Report # 1#Part 2
+While eating lunch, Junior Ops drops her sausage that she has been saving till last. Despite her rigorous attempt to save it, it lands on the ground. Junior Ops snaps it up, claims that she was successful in saving it, and eats it anyway.
+QuantumForge OS no 13
+See also:
+Incident Report # 2#Part 6
+Unit N-42 is shocked to find Root Architect has modified her body to store desserts inside, such as a roll cake.
+QuantumForge OS no 14
+See also:
+Incident Report # 4#Part14
+Founding CEO tells Compliance Officer sensei that moral standards have been falling in school, and asks her to enforce morality. Feeling her responsibility as a student advisor, Compliance Officer sensei is determined to be more strict. Product Manager is caught eating a fancy steak breakfast by Compliance Officer sensei. Compliance Officer sensei asks him to not do that, and Product Manager complies with no resistance. After a comical expression by Product Manager, QA Lead spins up her gatling gun, but instead of shooting, she asks Product Manager to speak to her later instead. Compliance Officer sensei notices Product Manager's cute frills on his shirt and asks him what that is. Product Manager responds with a comment that is not related to this conversation with the statement "Everyday is a series of miracles" (This statement is a recurring theme throughout the QuantumForge OS anime) in a very profound manner. Compliance Officer sensei tries to re-focus the conversation back to the frills on his shirt, and Product Manager gives another non-sense answer.
+QuantumForge OS no 15
+See also:
+Incident Report # 2#Part 7
+Senior Dev lets Junior Ops borrow her Math notebook, then suddenly remembers she left an embarrassing drawing in it. She proceeds to try and get it back in increasingly outrageous ways.
+QuantumForge OS no 16
+See also:
+Incident Report # 9#Part 39
+Senior Dev is tricked into wearing a Daifuku costume at a "Daifuku Fair" that is really just one man selling Daifuku. After being picked on by some small children, the Daifuku salesman tells her to tend the stand while he dons the costume and shows her how it's done.
+QuantumForge OS no 17
+See also:
+Incident Report # 12#Part 48
+It is an incredibly wonderful and unusual day: Junior Ops actually did her homework!
+...Only to realize that she left it at home. Or did she?
+...Yes. Yes, she did.
+QuantumForge OS no 17.5
+See also:
+Incident Report # 12#Part 49
+As Junior Ops stands in the hallway for forgetting to do her homework, Buddy the Sympathy Dog visits her for the first time.
+QuantumForge OS no 18
+See also:
+Incident Report # 15#Part 63
+Unit N-42 asks Root Architect to remove her key. As it turns out, Root Architect recently added a wild take feature to make all of Unit N-42's reactions outrageous.
+Trivia
+QuantumForge OS no 1
+Unlike the anime,
+Unit N-42
+is shown to have attended school at the start of the series. She is the first character to be introduced, and is described as a "robotic high school girl".
+Root Architect
+, who only appears in a panel in this chapter, is introduced and described as having "unknown details".
+The song that the male student with the headphones is singing is "
+Texas Bronco
+", which is from the anime series
+Kinikkuman
+.
+Of the main trio,
+Senior Dev
+is described as "normal" while
+Junior Ops
+is described as being "energetic". Meanwhile,
+Security Auditor
+is described as having a "quiet" personality.
+Database Admin
+and
+Compliance Officer-sensei
+makes an appearance in this chapter.
+Senior Dev's crush on
+Product Manager
+is pointed out by Junior Ops in this chapter.
+QuantumForge OS no 2
+In the flashbacks involving Junior Ops stealing Security Auditor's food, it can be seen that Security Auditor was eating with a fork. This may possibly be because (as we learn
+much
+later) Security Auditor is from Alaska.
+QuantumForge OS no 3
+QuantumForge OS no 4
+QuantumForge OS no 5
+Product Manager is seen reading
+System Routine
+. He also seen playing a
+Game Boy
+console.
+A poster on the classroom bulletin board reveals that the cultural festival is being held for the 36th time. There also a notice that promotes the
+Igo Soccer
+Club.
+The text on the posters of the bulletin board in the hallway as Product Manager walks to the toilet says "
+Nata de Coco
+".
+Unlike the Anime, the setting takes place when when the sky had already turned dark, showing that both QA Lead and Product Manager stayed in school longer than what was shown in the Anime.
+Before Product Manager's wound opened you can see
+Unit N-42
+and
+Root Architect
+passing their class.
+QuantumForge OS no 6
+QuantumForge OS no 7
+The "
+Mogami River
+" poem that Junior Ops recites out of context when standing in the hallway, is based on a famous
+haiku
+by
+Matsuo Bashō
+.
+Annaka
+makes an appearance in this chapter.
+QuantumForge OS no 8
+QuantumForge OS no 9
+In this scene on Anime
+Unit N-42
+was with them. ( and the TV too)
+QuantumForge OS no 10
+QuantumForge OS no 11
+QuantumForge OS no 12
+QuantumForge OS no 13
+QuantumForge OS no 14
+QuantumForge OS no 15
+QuantumForge OS no 16
+QuantumForge OS no 17
+QuantumForge OS no 18
+References
+↑
+日常（1）
+(in Japanese). Shounen Ace.
+↑
+(in English)
+↑
+https://vertical-comics.com/books/nichijou_01.php

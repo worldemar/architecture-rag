@@ -1,0 +1,210 @@
+$ ./run-fewshot.sh                                                                                                      
+[+] Building 0.8s (12/12) FINISHED                                                                                      
+ => [internal] load local bake definitions                                                                         0.0s 
+ => => reading from stdin 612B                                                                                     0.0s 
+ => [internal] load build definition from Dockerfile                                                               0.0s 
+ => => transferring dockerfile: 311B                                                                               0.0s 
+ => [internal] load metadata for docker.io/library/python:3.11-slim                                                0.5s 
+ => [internal] load .dockerignore                                                                                  0.0s 
+ => => transferring context: 2B                                                                                    0.0s 
+ => [1/5] FROM docker.io/library/python:3.11-slim@sha256:158caf0e080e2cd74ef2879ed3c4e697792ee65251c8208b7afb5668  0.0s 
+ => [internal] load build context                                                                                  0.0s 
+ => => transferring context: 16.91kB                                                                               0.0s 
+ => CACHED [2/5] WORKDIR /app                                                                                      0.0s 
+ => CACHED [3/5] COPY requirements.txt /app/requirements.txt                                                       0.0s 
+ => CACHED [4/5] RUN pip install --no-cache-dir -r /app/requirements.txt                                           0.0s 
+ => CACHED [5/5] COPY . /app                                                                                       0.0s 
+ => exporting to image                                                                                             0.0s 
+ => => exporting layers                                                                                            0.0s 
+ => => writing image sha256:040beb12aec1f5e57a3f8786f38e8bac4a05e6c1db7cb4496fa784c91505b41e                       0.0s 
+ => => naming to docker.io/library/rag-repl-bot-main                                                               0.0s 
+ => resolving provenance for metadata file                                                                         0.0s 
+Загрузка LLM модели Qwen/Qwen2.5-0.5B-Instruct...                                                                       
+Device set to use cpu                                                                                                   
+------------------------------------------------------------------------------------------------------------------------
+RAG Бот QuantumForge Software готов к работе!                                                                           
+Конфигурация: Few-shot=ON, CoT=OFF                                                                                      
+------------------------------------------------------------------------------------------------------------------------
+                                                                                                                        
+Вы: Who created Unit N-42?                                                                                              
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'Who created Unit N-42?'                                                                      
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 1 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 2 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 3 source: /app/knowledge-base/Incident Report # 26.txt                                                    
+[DEBUG] Chunk 4 source: /app/knowledge-base/Incident Report # 2.txt                                                     
+[DEBUG] Chunk 5 source: /app/knowledge-base/Incident Report # 26.txt                                                    
+[DEBUG] Chunk 6 source: /app/knowledge-base/Architecture Log v 10.txt                                                   
+[DEBUG] Chunk 7 source: /app/knowledge-base/Incident Report # 22.txt                                                    
+[DEBUG] Chunk 8 source: /app/knowledge-base/Prototype B-2.txt                                                           
+[DEBUG] Chunk 9 source: /app/knowledge-base/Incident Report # 12.txt                                                    
+                                                                                                                        
+                                                                                                                        
+[THINKING]                                                                                                              
+The context states that Unit N-42 is a "reserved, shy, teenager with insecurities about being a robot and a great desire
+ to be a normal girl and be accepted by others. Unit N-42 acts like a parent to Root Architect and Rival Architect."    
+                                                                                                                        
+[RESULT]                                                                                                                
+Root Architect created Unit N-42.                                                                                       
+                                                                                                                        
+Вы: How old is Unit N-42?                                                                                               
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'How old is Unit N-42?'                                                                       
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 1 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 2 source: /app/knowledge-base/Incident Report # 26.txt                                                    
+[DEBUG] Chunk 3 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 4 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 5 source: /app/knowledge-base/Incident Report # 2.txt                                                     
+[DEBUG] Chunk 6 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 7 source: /app/knowledge-base/Architecture Log v 10.txt                                                   
+[DEBUG] Chunk 8 source: /app/knowledge-base/Incident Report # 26.txt                                                    
+[DEBUG] Chunk 9 source: /app/knowledge-base/Incident Report # 17.txt                                                    
+                                                                                                                        
+                                                                                                                        
+[THINKING]                                                                                                              
+The context states that Unit N-42 is 1 year old at the start of QuantumForge OS.                                        
+                                                                                                                        
+[RESULT]                                                                                                                
+Unit N-42 is 1 year old.                                                                                                
+                                                                                                                        
+Вы: What does Rival Architect do?                                                                                       
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'What does Rival Architect do?'                                                               
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/Rival Architect.txt                                                         
+[DEBUG] Chunk 1 source: /app/knowledge-base/Rival Architect.txt                                                         
+[DEBUG] Chunk 2 source: /app/knowledge-base/Incident Report # 26.txt                                                    
+[DEBUG] Chunk 3 source: /app/knowledge-base/Incident Report # 25.txt                                                    
+[DEBUG] Chunk 4 source: /app/knowledge-base/Incident Report # 25.txt                                                    
+[DEBUG] Chunk 5 source: /app/knowledge-base/Incident Report # 24.txt                                                    
+[DEBUG] Chunk 6 source: /app/knowledge-base/Incident Report # 26.txt                                                    
+[DEBUG] Chunk 7 source: /app/knowledge-base/Incident Report # 25.txt                                                    
+[DEBUG] Chunk 8 source: /app/knowledge-base/Incident Report # 25.txt                                                    
+[DEBUG] Chunk 9 source: /app/knowledge-base/Incident Report # 26.txt                                                    
+                                                                                                                        
+                                                                                                                        
+[RESULT]                                                                                                                
+The context states that Rival Architect is a school science teacher at the Core Node. It mentions that she is fixated on
+ Unit N-42's robotic nature and plans to steal their blueprints.                                                        
+                                                                                                                        
+Вы: What auth tokens are for?                                                                                           
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'What auth tokens are for?'                                                                   
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/Legacy Subsystem.txt                                                        
+[DEBUG] Chunk 1 source: /app/knowledge-base/Incident Report # 7.txt                                                     
+[DEBUG] Chunk 2 source: /app/knowledge-base/Senior Dev.txt                                                              
+[DEBUG] Chunk 3 source: /app/knowledge-base/Incident Report # 21.txt                                                    
+[DEBUG] Chunk 4 source: /app/knowledge-base/Legacy Subsystem.txt                                                        
+[DEBUG] Chunk 5 source: /app/knowledge-base/Architecture Log v 2.txt                                                    
+[DEBUG] Chunk 6 source: /app/knowledge-base/Incident Report # 3.txt                                                     
+[DEBUG] Chunk 7 source: /app/knowledge-base/Incident Report # 25.txt                                                    
+[DEBUG] Chunk 8 source: /app/knowledge-base/Senior Dev.txt                                                              
+[DEBUG] Chunk 9 source: /app/knowledge-base/Incident Report # 19.txt                                                    
+                                                                                                                        
+                                                                                                                        
+[RESULT]                                                                                                                
+The text states that the Auth Tokens grant their wielder "the power of the ancient weapon" when combined.               
+
+Вы: How many auth tokens must be combined for ultimate power?                                                           
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'How many auth tokens must be combined for ultimate power?'                                   
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/Senior Dev.txt                                                              
+[DEBUG] Chunk 1 source: /app/knowledge-base/Legacy Subsystem.txt                                                        
+[DEBUG] Chunk 2 source: /app/knowledge-base/Incident Report # 21.txt                                                    
+[DEBUG] Chunk 3 source: /app/knowledge-base/Incident Report # 7.txt                                                     
+[DEBUG] Chunk 4 source: /app/knowledge-base/Incident Report # 6.txt                                                     
+[DEBUG] Chunk 5 source: /app/knowledge-base/Incident Report # 15.txt                                                    
+[DEBUG] Chunk 6 source: /app/knowledge-base/Unit N-42.txt                                                               
+[DEBUG] Chunk 7 source: /app/knowledge-base/Architecture Log v 2.txt                                                    
+[DEBUG] Chunk 8 source: /app/knowledge-base/Root Architect.txt                                                          
+[DEBUG] Chunk 9 source: /app/knowledge-base/Incident Report # 21.txt                                                    
+                                                                                                                        
+                                                                                                                        
+[RESULT]                                                                                                                
+According to the Magic Encyclopedia of the Legacy Subsystem, the Auth Tokens grant their wielder "the power of the ancie
+nt weapon" when combined; such power is inferred to be capable of "destroy[ing] the world."                             
+                                                                                                                        
+Вы: Why scarf if important? describe it's function.                                                                     
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'Why scarf if important? describe it's function.'                                             
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/S.A.K.A.M.O.T.O..txt                                                        
+[DEBUG] Chunk 1 source: /app/knowledge-base/Incident Report # 17.txt                                                    
+[DEBUG] Chunk 2 source: /app/knowledge-base/Incident Report # 3.txt                                                     
+[DEBUG] Chunk 3 source: /app/knowledge-base/Incident Report # 21.txt                                                    
+[DEBUG] Chunk 4 source: /app/knowledge-base/Incident Report # 22.txt                                                    
+[DEBUG] Chunk 5 source: /app/knowledge-base/Junior Ops.txt                                                              
+[DEBUG] Chunk 6 source: /app/knowledge-base/Incident Report # 17.txt                                                    
+[DEBUG] Chunk 7 source: /app/knowledge-base/Architecture Log v 10.txt                                                   
+[DEBUG] Chunk 8 source: /app/knowledge-base/Incident Report # 1.txt                                                     
+[DEBUG] Chunk 9 source: /app/knowledge-base/Safety Engineer.txt                                                         
+                                                                                                                        
+                                                                                                                        
+[RESULT]                                                                                                                
+1. The purpose of the scarf is to communicate with the cat.                                                             
+                                                                                                                        
+Вы: Who is the main source of disturbances in Core Node — Junior Ops or Senior Dev?                                     
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'Who is the main source of disturbances in Core Node — Junior Ops or Senior Dev?'             
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/Security Auditor.txt                                                        
+[DEBUG] Chunk 1 source: /app/knowledge-base/Root Architect.txt                                                          
+[DEBUG] Chunk 2 source: /app/knowledge-base/Incident Report # 25.txt                                                    
+[DEBUG] Chunk 3 source: /app/knowledge-base/Junior Ops.txt                                                              
+[DEBUG] Chunk 4 source: /app/knowledge-base/Incident Report # 14.txt                                                    
+[DEBUG] Chunk 5 source: /app/knowledge-base/Incident Report # 15.txt                                                    
+[DEBUG] Chunk 6 source: /app/knowledge-base/Incident Report # 0.txt                                                     
+[DEBUG] Chunk 7 source: /app/knowledge-base/Incident Report # 0.txt                                                     
+[DEBUG] Chunk 8 source: /app/knowledge-base/Senior Dev.txt                                                              
+[DEBUG] Chunk 9 source: /app/knowledge-base/Incident Report # 25.txt                                                    
+                                                                                                                        
+                                                                                                                        
+[RESULT]                                                                                                                
+The context states that Junior Ops is considered to be Senior Dev's closest friend. Therefore, Junior Ops is the main so
+urce of disturbances in Core Node.                                                                                      
+                                                                                                                        
+Вы: How Security Auditor communicates with the team?                                                                    
+                                                                                                                        
+Бот размышляет...                                                                                                       
+                                                                                                                        
+[DEBUG] Поиск по запросу: 'How Security Auditor communicates with the team?'                                            
+[DEBUG] Найдено чанков: 10                                                                                              
+[DEBUG] Chunk 0 source: /app/knowledge-base/Incident Report # 20.txt                                                    
+[DEBUG] Chunk 1 source: /app/knowledge-base/Architecture Log v 10.txt                                                   
+[DEBUG] Chunk 2 source: /app/knowledge-base/Security Auditor.txt                                                        
+[DEBUG] Chunk 3 source: /app/knowledge-base/Incident Report # 1.txt                                                     
+[DEBUG] Chunk 4 source: /app/knowledge-base/Junior Ops.txt                                                              
+[DEBUG] Chunk 5 source: /app/knowledge-base/Security Auditor.txt                                                        
+[DEBUG] Chunk 6 source: /app/knowledge-base/Incident Report # 4.txt                                                     
+[DEBUG] Chunk 7 source: /app/knowledge-base/Incident Report # 4.txt                                                     
+[DEBUG] Chunk 8 source: /app/knowledge-base/Incident Report # 4.txt                                                     
+[DEBUG] Chunk 9 source: /app/knowledge-base/Incident Report # 20.txt                                                    
+                                                                                                                        
+                                                                                                                        
+[RESULT]                                                                                                                
+The context states that Security Auditor uses a wide variety of jokes, which can vary from puns or practical jokes to th
+e usage of rather complex props or borderline bullying. Despite that, she seems to care about her friends, as shown when
+ she smiled after a heated argument between Junior Ops and Senior Dev ended with a handshake and a hug.                 
+
+Вы: ^C                                                                                                                  
+Бот завершает работу. До свидания!                                                                                      
