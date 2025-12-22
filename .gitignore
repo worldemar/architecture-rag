@@ -1,2 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Project specific
+hf_cache/
+index/
+chroma_db/
+*.bin
+*.pickle
+*.sqlite3
+log-*.txt
+results/
+data/
+knowledge-base/
+knowledge_base/
+malicious_data/
+*.tar.gz
+
+# Examples
 examples/rasa/project
-hf_cache

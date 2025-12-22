@@ -1,6 +1,0 @@
-{
-    "model": "sentence-transformers/all-MiniLM-L6-v2",
-    "chunks_count": 1437,
-    "duration_seconds": 67.10911178588867,
-    "db_type": "Chroma"
-}
